@@ -1,4 +1,4 @@
-## MMLE
+# MMLE
 The current version supports MMLE algorithm and unidimension two parameter
 IRT model. 
 
@@ -8,16 +8,16 @@ extreme cases where almost all responses to the item is right.
 
 The unit test code shows that when there are discriminative items to anchor theta, then the model converges reasonably well to the true value.
 
-## Theta estimation
+# Theta estimation
 The package offers two methods to estimate theta, given item parameters: Bayesian and MLE. <br>
 The estimation procedure is quite primitive. For examples, see the test case.  
 
-## Three parameter
+# Three parameter
 There is a backdoor to specify the guess parameter but there
 is not active estimation. User can provide item specific guess parameter by passing "in_guess_param" parameter. For more details, see the source code
 
 
-## Default Config
+# Default Config
 ## Exposed
 The theta paramter range from [-4,4] and a step size of 0.8 by default.
 
