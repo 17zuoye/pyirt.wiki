@@ -11,3 +11,7 @@ If the data are truly big, say billions, a mongo DAO is implemented to go beyond
 - No joint estimation. 
 
 Under conditional independence assumption, estimate each item's parameter is consistent but inefficient.
+
+The scipy minimize is as good as cvxopt.cp and matlab fmincon on item parameter estimation to the 6th decimal point, which can be viewed as identical for all practical purposes.
+
+However, the convergence is pretty slow. It requires about 10k obeverations per item to recover the parameter to the 0.01 precision.
